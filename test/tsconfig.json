@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "es2020",
+        "module": "commonjs",
+        "moduleResolution": "node10",
+        "ignoreDeprecations": "5.0",
+        "outDir": "../.test-build",
+        "rootDir": "..",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "types": ["node"]
+    },
+    "include": ["../src/**/*.ts", "./*.ts", "../live/*.ts"]
+}

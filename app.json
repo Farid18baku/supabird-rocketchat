@@ -1,0 +1,16 @@
+{
+    "id": "fa86d380-d419-4da0-95d6-e19ff18c447b",
+    "name": "SupaBird",
+    "nameSlug": "supabird",
+    "version": "1.0.0",
+    "description": "Schedule social media posts, list and cancel them, and get post ideas from SupaBird with the /supabird slash command.",
+    "requiredApiVersion": "^1.45.0",
+    "author": {
+        "name": "SupaBird",
+        "homepage": "https://supabird.io",
+        "support": "mailto:farid@supabird.io"
+    },
+    "classFile": "SupaBirdApp.ts",
+    "iconFile": "icon.png",
+    "implements": []
+}

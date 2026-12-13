@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+        "target": "es2017",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "declaration": false,
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "strictNullChecks": true,
+        "noImplicitAny": true,
+        "outDir": ".tmp",
+        "lib": ["es2017"],
+        "skipLibCheck": true,
+        "types": []
+    },
+    "include": ["**/*.ts"],
+    "exclude": ["node_modules", "test", "live", ".test-build", ".tmp", "dist"]
+}

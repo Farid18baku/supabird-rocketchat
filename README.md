@@ -46,7 +46,13 @@ The app talks only to SupaBird's API at **api.supabird.io**, and only when someo
 
 ## Status
 
-The command code is unit-tested against a mocked HTTP accessor (`npm test`), and its requests were checked live against the real SupaBird API (schedule a week out, list, unschedule; bad key; past time; ideas job through to its result). `rc-apps package` passes. **The app has not been run inside a real Rocket.Chat server yet:** no Rocket.Chat server was available when 1.0.0 was made. Please report problems as issues on this repository or to farid@supabird.io.
+The command code is unit-tested against a mocked HTTP accessor (`npm test`), and its requests were checked live against the real SupaBird API. `rc-apps package` passes.
+
+The app was also installed in a real **Rocket.Chat 6.13.0** server (Docker, MongoDB 7) and every `/supabird` subcommand was run through the slash-command API with a real SupaBird key: help, connect (bad and good key), status, sets, schedule a week out, scheduled, unschedule (twice), a past time, disconnect and the shared workspace key. All replies came back ephemeral and correct on the first run (output in `server-test/e2e-output.txt` in the SupaBird integrations repository). Not covered: `/supabird ideas` returning ideas inside the server (the test account has too few posts for SupaBird's own-style ideas; the error message was shown correctly), the web client's look of the replies, and other Rocket.Chat versions.
+
+**Rocket.Chat 7.10 and newer:** in a Community workspace without a licence, Rocket.Chat refuses to enable a *private* app ("license-prevented"; private apps are limited to 0 there, while Marketplace apps are allowed). On those versions this app can only be used once it is installed from the Marketplace, or on a licensed workspace.
+
+Please report problems as issues on this repository or to farid@supabird.io.
 
 ## Development
 
